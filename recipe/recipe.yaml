@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "4.70.1"
+  version: "4.70.2"
 
 package:
   name: tqdm
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/t/tqdm/tqdm-${{ version }}.tar.gz
-  sha256: cefd0eca11b2a37a3aee776544d4f4ae913f02688135b5556b8788dfa474afc4
+  sha256: ade66c02b42aad5b97ae4ac56d6a3811e1bba404be081ae325e95d510f39079c
 
 build:
   number: 0
